@@ -3,7 +3,7 @@
 # 🎮 Shader do Game Boy para Batocera
 
 ![Batocera v44](https://img.shields.io/badge/Batocera-v44-17698f?style=flat-square)
-![Núcleo Gambatte](https://img.shields.io/badge/n%C3%BAcleo-Gambatte-596b2f?style=flat-square)
+![Núcleo Gambatte](https://img.shields.io/badge/N%C3%BAcleo-Gambatte-596b2f?style=flat-square)
 ![OpenGL e GLSL](https://img.shields.io/badge/OpenGL-GLSL-35546b?style=flat-square&logo=opengl&logoColor=white)
 
 ---
@@ -13,7 +13,7 @@
 
 </div>
 
-O shader **gb-corujagames** foi feito do zero para jogos do Game Boy rodando no Batocera da Raspberry Pi. Ele recria o visual do portátil deixando o mais realista possível. Foram feitas centenas de testes de cores comparando com o original, até conseguir chegar nessa versão. Esperamos que gostem!
+O shader **gb-corujagames** foi feito do zero para jogos do Game Boy que rodam no Batocera da Raspberry Pi. Ele recria o visual do portátil deixando o mais realista possível. Foram feitas centenas de testes de cores comparando com o original, até conseguir chegar nessa versão. Espero que gostem!
 
 ---
 
