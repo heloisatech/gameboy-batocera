@@ -13,11 +13,24 @@
 
 </div>
 
-O shader **gb-corujagames** foi feito do zero para jogos do Game Boy que rodam no Batocera da Raspberry Pi. Ele recria o visual do portátil deixando o mais realista possível. Foram feitas centenas de testes de cores comparando com o original, até conseguir chegar nessa versão. Espero que gostem!
+O shader **gb-corujagames** foi feito do zero para jogos do Game Boy que rodam no Batocera da Raspberry Pi. Ele recria o visual do portátil deixando o mais realista possível. Foram feitas centenas de testes de cores comparando com o original, até conseguir chegar nessa versão. A borda dinâmica Espero que gostem!
 
 ---
 
-> [!TIP]
+**NOVIDADE!** <br>
+**Bordas Dinâmicas** <br>
+Imagens do jogo com transparência muito suave, passam no lugar da borda amarela em volta do jogo.
+
+---
+
+**Game Boy Original / Screenshot no Retroarch do Batocera** <br>
+(O brilho vai depender de cada tv ou tela utilizada)
+
+<img width="550" height="243" alt="Shader" src="https://github.com/user-attachments/assets/6d5cfe89-4380-4c24-8e4d-c22457572c99" />
+
+---
+
+
 > **Primeira instalação?** Se você usa Windows, [baixe o instalador](./Instalador-GB-CorujaGames.exe?raw=true), extraia o ZIP e siga o [guia de instalação pelo Windows](#windows). O programa já inclui o shader. Você pode fazer tudo pelos botões, sem usar o terminal.
 
 ---
@@ -130,6 +143,5 @@ sh /userdata/system/gb-corujagames/install.sh restore
 
 ---
 
-> [!NOTE]
 > A restauração recupera as opções de Game Boy que o instalador alterou. O shader permanece disponível no menu. O backup é removido após a restauração e não inclui cópias dos arquivos do shader.
 
