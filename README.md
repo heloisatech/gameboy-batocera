@@ -19,7 +19,7 @@ O shader **gb-corujagames** foi feito do zero para jogos do Game Boy que rodam n
 
 **NOVIDADE!** <br>
 **Bordas Dinâmicas** <br>
-Imagens do jogo com transparência muito suave, passam no lugar da borda amarela em volta do jogo.
+Imagens do jogo em tempo real, com transparência muito suave, são mostradas no lugar da borda amarela em volta do jogo.
 
 ---
 
