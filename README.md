@@ -11,6 +11,12 @@
 [![Download Windows installer](https://img.shields.io/badge/Windows-Download%20installer-1666ae?style=for-the-badge)](./Instalador-GB-CorujaGames.exe?raw=true)
 [![Download manual installation package](https://img.shields.io/badge/Batocera-Manual%20installation-48652f?style=for-the-badge&logo=linux&logoColor=white)](./GB-Batocera-CorujaGames.zip?raw=true)
 
+---
+
+[![Português Brasil](https://img.shields.io/badge/Idioma-Portugu%C3%AAs%20BR-009739?style=for-the-badge&logo=googletranslate&logoColor=white)](./README.pt-BR.md)
+
+---
+
 </div>
 
 The **gb-corujagames** shader was built from scratch for Game Boy games running on Batocera on the Raspberry Pi. It recreates the handheld's original look as realistically as possible. Hundreds of color tests were carried out against the original hardware to achieve this version. The dynamic border. I hope you enjoy it!
